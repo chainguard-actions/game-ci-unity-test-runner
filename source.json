@@ -1,6 +1,16 @@
 {
   "owner": "game-ci",
   "repo": "unity-test-runner",
-  "version": "",
-  "url": "https://github.com/game-ci/unity-test-runner"
+  "version": "v4.4.1",
+  "commit_sha": "bc6f9fd0366fedf9f18b938c5e7a8e9d9714269a",
+  "url": "https://github.com/game-ci/unity-test-runner",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/game-ci/unity-test-runner/v4.4.1/sha256-03c7fc76944fb06975bf991194ae80ff5cbf78450cb3ee1f701dc309df7dfdef.tar.gz",
+    "sha256": "03c7fc76944fb06975bf991194ae80ff5cbf78450cb3ee1f701dc309df7dfdef",
+    "size_bytes": 1927973
+  }
 }
