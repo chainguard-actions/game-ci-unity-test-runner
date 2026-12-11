@@ -14,6 +14,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v4.3.0 | [`v4.3.0`](https://github.com/chainguard-actions/game-ci-unity-test-runner/tree/v4.3.0) | [`eba7e93`](https://github.com/game-ci/unity-test-runner/commit/eba7e93e664e4d4fc605a973c8a928f6ce1de2a9) | — |
 | v4.3.1 | [`v4.3.1`](https://github.com/chainguard-actions/game-ci-unity-test-runner/tree/v4.3.1) | [`0ff419b`](https://github.com/game-ci/unity-test-runner/commit/0ff419b913a3630032cbe0de48a0099b5a9f0ed9) | — |
 | v4.4.0 | [`v4.4.0`](https://github.com/chainguard-actions/game-ci-unity-test-runner/tree/v4.4.0) | [`32e5771`](https://github.com/game-ci/unity-test-runner/commit/32e57712352b500e17974b245a6dce9e11a73213) | [`HARDENING.md`](https://github.com/chainguard-actions/game-ci-unity-test-runner/blob/v4.4.0/HARDENING.md) |
+| v4.4.1 | [`v4.4.1`](https://github.com/chainguard-actions/game-ci-unity-test-runner/tree/v4.4.1) | [`bc6f9fd`](https://github.com/game-ci/unity-test-runner/commit/bc6f9fd0366fedf9f18b938c5e7a8e9d9714269a) | [`HARDENING.md`](https://github.com/chainguard-actions/game-ci-unity-test-runner/blob/v4.4.1/HARDENING.md) |
 | v5.0.0-beta.1 | [`v5.0.0-beta.1`](https://github.com/chainguard-actions/game-ci-unity-test-runner/tree/v5.0.0-beta.1) | [`f7d28f8`](https://github.com/game-ci/unity-test-runner/commit/f7d28f891263d875d47ef34370e9e8dd6087e1ef) | [`HARDENING.md`](https://github.com/chainguard-actions/game-ci-unity-test-runner/blob/v5.0.0-beta.1/HARDENING.md) |
 
 ## Privacy
